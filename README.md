@@ -11,6 +11,10 @@ A buyer sees an error while recording a goods receipt. Here is how the support t
 3. **Investigate.** The support agent filters the queue by company and department, asks for the steps that produced the error, and tracks the investigation in the task list.
 4. **Confirm the outcome.** The agent records the proposed fix in a comment. The buyer can reply on the same ticket after testing the goods receipt again.
 
+### Example ticket comment
+
+Synthetic example for Purchasing. The buyer selected a closed order line while recording a receipt. On a test order, select an open line and check the warehouse and remaining quantity. Expect one receipt against that line. Ask the buyer to record the outcome here before closing the ticket. The support desk stores this discussion separately from SAP.
+
 ## What each role sees
 
 | Role | In the application |
