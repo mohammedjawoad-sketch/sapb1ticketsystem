@@ -108,4 +108,16 @@ Use sample data for demonstrations. Keep account credentials, tokens and custome
 
 ---
 
-**Mohammed Jawoad** · [Portfolio](https://mohammedjawoad.me/) · [SAP Business One case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/)
+## About the author
+
+**Mohammed Jawoad | ERP Consultant**
+
+I led SAP Business One implementations from process design through data migration, user acceptance testing and the final go-live decision. I contributed to an SAP S/4HANA manufacturing rollout for four months. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
+
+**محمد جواد | استشاري أنظمة تخطيط موارد المؤسسة (ERP)**
+
+قدتُ تطبيق SAP Business One من تصميم إجراءات العمل إلى ترحيل البيانات واختبارات قبول المستخدمين واتخاذ قرار بدء التشغيل. شاركتُ أربعة أشهر في تطبيق SAP S/4HANA في قطاع التصنيع، وأعمل حالياً بصفة استشاري سلاسل الإمداد ضمن مشروع Oracle Fusion Cloud SCM في قطاع النفط والغاز.
+
+هذا التطبيق مخصّص لمتابعة طلبات الدعم لدى فرق SAP Business One. تُحفظ الطلبات في قاعدة بيانات مستقلة، ويمكن للمستخدم تأكيد النتيجة بعد اختبار الحل المقترح.
+
+[Portfolio](https://mohammedjawoad.me/) · [الموقع بالعربية](https://mohammedjawoad.me/ar/) · [English CV](https://mohammedjawoad.me/cv/) · [السيرة الذاتية بالعربية](https://mohammedjawoad.me/ar/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [SAP Business One case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies)
