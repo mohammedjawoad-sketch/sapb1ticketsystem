@@ -112,6 +112,8 @@ Use sample data for demonstrations. Keep account credentials, tokens and custome
 
 **Mohammed Jawoad | ERP Consultant**
 
-I lead ERP implementations across manufacturing, distribution and finance. On SAP Business One, I led functional and technical teams from process design through migration, acceptance testing and go-live. I contributed four months as a functional consultant on an SAP S/4HANA manufacturing rollout. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
+I lead ERP implementations across manufacturing, supply chain and finance. I led functional and technical teams through SAP Business One process design, configuration, data migration, user acceptance testing and go-live. I also led an ERPNext implementation in construction.
+
+I spent four months as a functional consultant on an SAP S/4HANA rollout for a perfume manufacturer. I now participate in supply chain workshops as a consultant on an Oracle Fusion Cloud SCM project in oil and gas.
 
 [Portfolio](https://mohammedjawoad.me/) · [English CV](https://mohammedjawoad.me/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [SAP Business One case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies)
