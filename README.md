@@ -114,10 +114,4 @@ Use sample data for demonstrations. Keep account credentials, tokens and custome
 
 I lead ERP implementations across manufacturing, distribution and finance. On SAP Business One, I led functional and technical teams from process design through migration, acceptance testing and go-live. I contributed four months as a functional consultant on an SAP S/4HANA manufacturing rollout. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
 
-**محمد جواد | استشاري أنظمة تخطيط موارد المؤسسة (ERP)**
-
-أقود تطبيق أنظمة ERP في التصنيع والتوزيع والمالية. قدتُ الفرق الوظيفية والتقنية في تطبيق SAP Business One من تصميم الإجراءات إلى ترحيل البيانات واختبارات القبول والتشغيل الفعلي. شاركتُ أربعة أشهر بصفة استشاري وظيفي في تطبيق SAP S/4HANA بمصنع عطور، وأعمل حالياً استشاري سلاسل الإمداد ضمن مشروع Oracle Fusion Cloud SCM في قطاع النفط والغاز.
-
-هذا التطبيق مخصّص لمتابعة طلبات الدعم لدى فرق SAP Business One. تُحفظ الطلبات في قاعدة بيانات مستقلة، ويمكن للمستخدم تأكيد النتيجة بعد اختبار الحل المقترح.
-
-[Portfolio](https://mohammedjawoad.me/) · [الموقع بالعربية](https://mohammedjawoad.me/ar/) · [English CV](https://mohammedjawoad.me/cv/) · [السيرة الذاتية بالعربية](https://mohammedjawoad.me/ar/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [SAP Business One case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies)
+[Portfolio](https://mohammedjawoad.me/) · [English CV](https://mohammedjawoad.me/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [SAP Business One case studies](https://github.com/mohammedjawoad-sketch/erp-case-studies)
